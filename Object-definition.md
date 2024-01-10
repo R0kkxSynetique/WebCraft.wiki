@@ -23,5 +23,19 @@
   - its quantity
   - its slot in the save
 
+## database format
+`{
+  "owner_id": "1",
+  "name":"",
+  "date":"10.01.2024",
+  "items":[
+    {
+      "id":"7",
+      "quantity":"17",
+      "slot":"28"
+    }
+  ]  
+}`
+
 ## usage
 Saves the user game progression. Stores the items of the user.
