@@ -15,8 +15,13 @@
 # Inventory (game)
 ## property
 - unique id
-- list of items which contains the quantity, the location, aso
+- owner's id
 - name
+- date
+- list of items where each item has:
+  - item itself
+  - its quantity
+  - its slot in the save
 
 ## usage
 Saves the user game progression. Stores the items of the user.
